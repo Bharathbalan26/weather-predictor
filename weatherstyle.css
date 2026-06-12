@@ -1,0 +1,118 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: radial-gradient(circle at top left, #f4d9ff 0%, #f7f5ff 35%, #d8f4ff 100%);
+    color: #3f3d56;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+}
+
+.weatherform {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 100%;
+    max-width: 480px;
+    margin-bottom: 24px;
+}
+
+#cityname {
+    width: 100%;
+    flex: 1 1 220px;
+    padding: 16px 18px;
+    font-size: 18px;
+    border: 1px solid rgba(122, 101, 255, 0.35);
+    border-radius: 16px;
+    background-color: rgba(255, 255, 255, 0.88);
+    box-shadow: 0 12px 30px rgba(109, 87, 255, 0.12);
+    outline: none;
+}
+
+#cityname:focus {
+    border-color: #8e7cff;
+    box-shadow: 0 0 0 4px rgba(142, 124, 255, 0.16);
+}
+
+#submit {
+    padding: 16px 28px;
+    font-size: 16px;
+    background: linear-gradient(135deg, #9f84ff, #ffd3e2);
+    color: #312e4d;
+    border: none;
+    border-radius: 16px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    box-shadow: 0 18px 40px rgba(159, 132, 255, 0.22);
+}
+
+#submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 22px 45px rgba(159, 132, 255, 0.28);
+}
+
+#card {
+    width: 100%;
+    max-width: 420px;
+    padding: 32px 28px;
+    border-radius: 28px;
+    background: rgba(255, 255, 255, 0.9);
+    box-shadow: 0 28px 80px rgba(45, 35, 101, 0.15);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    backdrop-filter: blur(12px);
+}
+
+.city {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #4b3d69;
+}
+
+.temp {
+    font-size: 3rem;
+    font-weight: 700;
+    color: #7d5fff;
+}
+
+.humidity,
+.desc {
+    font-size: 1rem;
+    color: #5f5d7d;
+}
+
+.error {
+    font-size: 0.98rem;
+    color: #b23a48;
+    font-weight: 600;
+    min-height: 1.2em;
+}
+
+@media (max-width: 520px) {
+    body {
+        padding: 12px;
+    }
+
+    .weatherform {
+        gap: 10px;
+    }
+
+    #cityname,
+    #submit,
+    #card {
+        width: 100%;
+        max-width: 100%;
+    }
+}
+
